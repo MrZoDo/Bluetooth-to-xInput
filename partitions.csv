@@ -1,0 +1,7 @@
+# ESP32-S3 Partition Table Configuration
+# The factory partition has been increased to 2MB to accommodate the larger application binary
+# Name,   Type, SubType, Offset,  Size, Flags
+nvs,      data, nvs,     0x9000,  0x5000,
+otadata,  data, ota,     0xe000,  0x2000,
+factory,  app,  factory, 0x10000, 0x200000,
+storage,  data, spiffs,  0x210000, 0xdf0000,

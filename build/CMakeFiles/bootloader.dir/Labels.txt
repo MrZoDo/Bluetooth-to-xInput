@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/CMakeFiles/bootloader
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/CMakeFiles/bootloader.rule
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/CMakeFiles/bootloader-complete.rule
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+F:/Docs/13. GitHub repositories/USB_converter_Adi/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

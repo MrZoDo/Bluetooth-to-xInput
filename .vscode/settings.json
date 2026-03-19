@@ -1,0 +1,11 @@
+{
+  "idf.currentSetup": "F:\\Docs\\VisualStudio_Extensions\\ESP32\\.espressif\\v5.5.3\\esp-idf",
+  "idf.portWin": "COM9",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.flashType": "UART",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  }
+}
